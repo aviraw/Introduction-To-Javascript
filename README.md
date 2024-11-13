@@ -29,11 +29,6 @@ JavaScript powers the interactive and dynamic behavior of websites. From handlin
 
 This guide is structured to allow you to explore topics in a progressive manner. It provides step-by-step instructions, code samples, and links to further reading.  
 
-- **Beginners:** Start with [Getting Started with JavaScript](#getting-started-with-javascript)  
-- **Experienced Developers:** Explore [Advanced Topics](#advanced-topics) or [Specialized Topics](#specialized-topics)  
-- **Contributors:** See [Contributing](#contributing) to learn how to improve this project  
-
----
 
 ## Getting Started with JavaScript  
 
