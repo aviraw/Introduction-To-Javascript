@@ -1,21 +1,21 @@
-#Control Flow and Loops
+# Control Flow and Loops
 
-##Overview
+## Overview
 
 In JavScript , **ControlFlow** Statements control the order in which code is executed . These statements are Broadly used and **Loops** Allow to repeat steps without rewriting the code multiple Times
 
 This section will cover :
 
-- [Different types of Control Statements](#Different Control Flow  in JavaScript)
-- [Type of Loops](#Types of Loops in JavaScript)
-- [Control Flow Examples](#Control Flow Examples in JavaScript)
+- [Different types of Control Statements](#Different-Control-flow-in-JavaScript)
+- [Type of Loops](#Types-of-Loops-in-JavaScript)
+- [Control Flow Examples](#Control-Flow-Examples-in-JavaScript)
 
 ## What is Control Statements
 
 Control flow statements in JavaScript control the order in which code is executed.
 These statements allow you to make decisions, repeat tasks, and jump between parts of a program based on specific conditions.
 
-###Example
+### Example
 
 ```
  To make a function it checks whether it is positive or negative then
@@ -23,7 +23,7 @@ These statements allow you to make decisions, repeat tasks, and jump between par
  leave the case of zero
 ```
 
-## Different Control flow in JavScript
+## Different Control flow in JavaScript
 
  Control Flow are divided into different types to use them as their suitable
 
@@ -110,14 +110,17 @@ OutPut : a is not equal to 5
 Control flow statements are backbone in programming for
 
 --->Decision-Making: To execute specific blocks of code based on conditions (e.g., if, if...else).
+
 --->Branching: To exit loops or skip iterations (break, continue).
+
 --->Looping: To repeat tasks (for, while, do...while).
+
 --->Switching: To handle multiple conditions effectively (switch).
 
 ### Types of Loops in JavaScript
 
-- [JavaScript For Loop](#JavaScriptv For Loop)
-- [JavaScript While Loop](#JavaScript While Loop)
+- [JavaScript For Loop](#JavaScript-For-Loop)
+- [JavaScript While Loop](#JavaScript-While-Loop)
 
 ### JavaScript For Loop
 
@@ -129,7 +132,9 @@ for (statement 1 ; statement 2 ; statement 3){    code here...}
 ```
 
 --->Statement 1: It is the initialization of the counter. It is executed once before the execution of the code block.
+
 --->Statement 2: It defines the testing condition for executing the code block
+
 --->Statement 3: It is the increment or decrement of the counter & executed (every time) after the code block has been executed.
 
 ### Example 1
@@ -224,6 +229,7 @@ while (i < arr.length) {
   console.log(arr[i]);
   i++;
 }
+```
 
 OutPut:
 10
@@ -237,11 +243,13 @@ A Do-While loop is another type of loop in JavaScript that is similar to the whi
 
 ### Example 1
 
+```javascript
 let count = 1;
 do {
   console.log(count);
   count++;
 } while (count <= 5);
+```
 
 OutPut:
 1
@@ -260,8 +268,6 @@ OutPut:
 | The number of iterations depends on the condition mentioned in the while block. | Irrespective of the condition mentioned in the do-while block, there will a minimum of 1 iteration. |
 | The block control condition is available at the starting point of the loop. | The block control condition is available at the endpoint of the loop. |
 |Syntax : while (condition) {Code block to b executed } | do {// code block to be executed } while (condition); |
-
-### Control Flow Examples in JavaScript
 
 ### Control Flow Examples in JavaScript
 
@@ -377,4 +383,30 @@ OutPut:
 11
 13
 17
-19o/
+19
+
+## Test YourSelf Knowledge
+
+1.Which of the follo99w9i9ng i99s NO9T a valid operator conditional statement in JavaScript?
+
+a)if
+
+b)else if
+
+c)switch
+
+d)elseif
+
+2.Which loop always execute at least once , even if the condition is false?
+
+a)for
+
+b)while
+
+c)do...while
+
+d)for...in
+
+## Conclusion
+
+Understanding ControlFlow and Loops is crucial for effective JavaScript programming. Mastery of these concepts will enable you to create dynamic and interactive applications. It enables us to create great functions.
